@@ -1,1 +1,1 @@
-If I wanted it to, this page could contain some guides, or links to guides.
+If I want this to be a list of links to guides like [[Getting started]] and [[Anatomy of an HTTP Transaction]] then I need to be manually creating those links here. So probably better to just tell the user to follow the links on the right if they want to browse.
