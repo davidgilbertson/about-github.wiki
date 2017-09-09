@@ -1,5 +1,5 @@
-[Home](https://github.com/davidgilbertson/about-github/wiki)
-* [API](https://github.com/davidgilbertson/about-github/wiki/API)
+[[Home]]
+* [[API]]
   * [[Assertion testing]]
   * [[Async hooks]]
-* Guides
+* [[Guides]]
